@@ -4,6 +4,14 @@ Aplicación de pareja en español para Android, iOS y web, hecha con React Nativ
 
 **Panal** es la sección donde la pareja gestiona su vínculo e invitaciones. Los SVG maestros de Elytra y sus criterios de uso están en el [sistema de diseño](DESIGN.md).
 
+## Vista previa
+
+<p align="center">
+  <a href="capturas/elytra-01-identidad.png"><img src="capturas/elytra-01-identidad.png" width="31%" alt="Identidad de Elytra con el logotipo oficial y la pantalla de bienvenida"></a>
+  <a href="capturas/elytra-02-planificacion.png"><img src="capturas/elytra-02-planificacion.png" width="31%" alt="Planificación en Elytra con la Agenda, el formulario de nueva cita y el detalle de una cita"></a>
+  <a href="capturas/elytra-03-experiencias.png"><img src="capturas/elytra-03-experiencias.png" width="31%" alt="Experiencias compartidas en Elytra con las pantallas de Inicio, Panal y reseñas"></a>
+</p>
+
 ## Puesta en marcha
 
 1. Ejecuta `npm install` dentro de esta carpeta.
